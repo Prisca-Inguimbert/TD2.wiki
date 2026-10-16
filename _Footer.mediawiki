@@ -1,4 +1,10 @@
 ==Sommaire==
 <br>
 '''1.''' exemple
-: 1.1 test
+: 1.1 [[Wikipedia:apple|Apple]] ().
+
+<pre style="color: blue">
+Ce texte est '''préformaté''' avec
+un style et les ''balises'' 
+'''''ne sont pas''''' interprétées
+</pre>
