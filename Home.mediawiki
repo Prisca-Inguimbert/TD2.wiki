@@ -2,13 +2,15 @@
 <br>
 D'après "umvie", '''Apple''' a été crée en '''1976''' par [[Wikipedia:Fonda|Steve Jobs]], [[Wikipedia:Fonda|Steve Wozniak]] et [[Wikipedia:Fonda|Ronald Wayne]]. Au lancement de la marque, Steve Jobs et Steve Wozniak voulaient un nom qui évoque la simplicité ainsi que la créativité. C'est Steve Jobs qui a choisi le nom de '''Apple'''. 
 <br><br>
-De plus, selon certaines informations le nom de Apple serait un hommage à [[Wikipedia:Isaac Newton|Isaac Newton]](physicien et mathématicien Anglais). Apple a pour signification "pomme" en français. Cela fait référence à pour la loi de la gravité. Mais également selon "umvie", la pomme représente le symbole de la santé.
-
-
+De plus, selon certaines informations, le nom de Apple serait un hommage à [[Wikipedia:Isaac Newton|Isaac Newton]](physicien et mathématicien Anglais). Apple a pour signification "pomme" en français. Cela fait référence à pour la loi de la gravité. Mais également selon "umvie", la pomme représente le symbole de la santé.
+<br>
+<br>
 {|
 |-  
-!    Apple<br>Fondateur::::Steve Jobs, Steve Wozniak, Ronald Wayne
+!    Apple<br>Fondateurs: Steve Jobs, Steve Wozniak, Ronald Wayne<br>Date de création: 1er avril 1979<br>PDG (2026): John Ternus<br><img width="30" height="46" alt="Apple_logo_black svg" src="https://github.com/user-attachments/assets/351e4b40-e2ab-4e0e-813e-14a8bf268a45" />
 |}
+
+
 
 
 
