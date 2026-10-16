@@ -1,4 +1,4 @@
 {| 
 |- 
-! ::::: Sommaire <br> 1. [[wikipedia:present |Présentation]] <br> 1.1 [[wikipedia:fonda|Les 3 fondateurs de Apple]] <br> 1.2 [[wikipedia:origine|L'origine de Apple]]
+! ::::: Sommaire <br> 1. [[wikipedia:present |Présentation]] <br> 2. Les 3 fondateurs de Apple <br> 2.1 [[wikipedia:jobs| Steve Jobs]] <br> 1.2 [[wikipedia:origine|L'origine de Apple]]
 |}
