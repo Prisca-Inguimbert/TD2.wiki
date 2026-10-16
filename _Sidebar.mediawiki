@@ -1,10 +1,12 @@
-===Apple=== 
+:::::::::Apple 
 
 
-Fondateurs : Steve Wozniak, Ronald Wayne et Steve Jobs
+'''Fondateurs :''' Steve Wozniak, Ronald Wayne et Steve Jobs
 
-Date de création : 1er avril 1979
+'''Date de création :''' 1er avril 1979
 
-PDG (2026) : John Ternus
+'''PDG (2026) :''' John Ternus
 
 <img width="120" height="148" alt="Apple_logo_black svg" src="https://github.com/user-attachments/assets/8b8e3fda-4ce1-42f0-8ce6-fea44bd8b907" />
+
+:Logo Apple
