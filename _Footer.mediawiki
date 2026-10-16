@@ -2,12 +2,6 @@
 <br>
 {| 
 |- 
-! coucouou <br>
-couc
-|-
-! coucou
-|-
-! Texte de l’en-tête 
-|-
-| Exemple 
+! coucouou <br> couc
+
 |}
