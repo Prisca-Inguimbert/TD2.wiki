@@ -1,2 +1,0 @@
-
-*_Logo Apple_*
